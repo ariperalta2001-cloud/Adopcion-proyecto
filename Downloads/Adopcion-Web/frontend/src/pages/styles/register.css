@@ -1,0 +1,113 @@
+/*
+* FONDO Y ALINEACIÓN DE LA PÁGINA
+*/
+.register-background {
+/* Propiedades para el fondo repetido (fondoinicio.jpg) */
+background-repeat: repeat; 
+background-position: center center;
+background-size: 200px; /* Tamaño del patrón de huellas/huesos */
+
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+position: relative;
+}
+
+.register-overlay {
+/* Overlay suave para mejorar la legibilidad del formulario */
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background-color: rgba(255, 255, 255, 0.4); /* Fondo blanco semi-transparente */
+z-index: 1;
+}
+
+/*
+* ESTILO DEL FORMULARIO DE REGISTRO (TARJETA)
+*/
+.register-container {
+max-width: 450px;
+width: 100%;
+padding: 35px;
+background: white; /* Fondo sólido blanco */
+border-radius: 10px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Sombra más fuerte */
+z-index: 2; /* Para estar sobre el overlay */
+display: grid;
+gap: 12px;
+}
+
+.register-container h2 {
+text-align: center;
+margin-bottom: 20px;
+color: #333;
+font-size: 2em;
+}
+
+/* Separación de campos y errores */
+.form-group {
+margin-bottom: 15px;
+}
+
+.register-container input {
+width: 100%;
+padding: 12px;
+border-radius: 5px;
+border: 1px solid #ccc;
+box-sizing: border-box;
+font-size: 1em;
+transition: border-color 0.3s;
+}
+
+.register-container input:focus {
+border-color: #2ecc71; /* Borde verde al enfocar */
+outline: none;
+}
+
+/* --- ESTILOS DE VALIDACIÓN PERSONALIZADA --- */
+.register-container .input-error {
+border-color: #e74c3c; /* Rojo de error */
+box-shadow: 0 0 0 1px #e74c3c;
+}
+
+.error-message {
+color: #e74c3c;
+font-size: 0.9em;
+margin-top: 2px;
+font-weight: bold;
+}
+/* --- FIN ESTILOS DE VALIDACIÓN --- */
+
+.register-button {
+width: 100%;
+padding: 12px;
+margin-top: 15px;
+background: #2ecc71; /* Verde coherente con el Landing */
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 1.1em;
+font-weight: bold;
+transition: background 0.3s;
+}
+
+.register-button:hover {
+background: #27ae60;
+}
+
+.login-link {
+text-align: center;
+margin-top: 15px;
+color: #555;
+font-size: 0.95em;
+}
+
+.login-link span {
+color: #2ecc71;
+cursor: pointer;
+text-decoration: underline;
+}

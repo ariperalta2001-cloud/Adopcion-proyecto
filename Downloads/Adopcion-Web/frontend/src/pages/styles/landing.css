@@ -1,0 +1,92 @@
+/*
+ * FONDO DE LA PÁGINA DE ATERRIZAJE
+ */
+.landing-page {
+  /* ¡Importante! Aquí se establecen las propiedades de la imagen de fondo */
+  background-repeat: repeat; /* Para que la imagen se repita */
+  background-position: center center;
+  background-size: 200px; /* Ajusta este valor para el tamaño de las huellas/huesos */
+  
+  display: flex;
+  gap: 40px; /* Espacio entre las tarjetas */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/*
+ * ESTILO DE CADA TARJETA (LOGIN / REGISTER)
+ */
+.landing-card {
+  background: white;
+  border: none; /* Quitamos el borde */
+  padding: 30px;
+  border-radius: 15px; /* Más redondeado */
+  width: 300px; /* Ancho ajustado */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.landing-card:hover {
+  transform: translateY(-8px); /* Efecto al pasar el mouse */
+}
+
+.card-icon {
+  font-size: 3.5em; /* Tamaño grande para los iconos de perro/gato */
+  margin-bottom: 15px;
+  display: block; /* Para que ocupe su propia línea y el margen funcione */
+}
+
+.landing-card h2 {
+  color: #333;
+  margin-top: 0;
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.landing-card p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+/*
+ * ESTILOS ESPECÍFICOS DE LOS BOTONES
+ */
+.landing-card button {
+  width: 100%;
+  padding: 14px; /* Mayor padding */
+  border: none;
+  border-radius: 8px; /* Más redondeado */
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.login-button {
+  background: #ff6600; /* Naranja para Login, como en la imagen */
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 102, 0, 0.4);
+}
+
+.login-button:hover {
+  background: #e65c00;
+  box-shadow: 0 6px 15px rgba(255, 102, 0, 0.6);
+}
+
+.register-button {
+  background: #5cb85c; /* Verde para Register, como en la imagen */
+  color: white;
+  box-shadow: 0 4px 10px rgba(92, 184, 92, 0.4);
+}
+
+.register-button:hover {
+  background: #4cae4c;
+  box-shadow: 0 6px 15px rgba(92, 184, 92, 0.6);
+}

@@ -1,0 +1,133 @@
+/*
+ * FONDO DE LA PÁGINA DE ADOPTANTES (similar al Dashboard y Mascotas)
+ */
+.adoptantes-background {
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  min-height: calc(100vh - 65px); /* Ajusta a la altura del NavBar */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Alinea arriba para dejar espacio al título */
+  position: relative;
+  padding-top: 50px; /* Espacio para el título y el botón */
+}
+
+.adoptantes-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Overlay oscuro */
+  z-index: 1;
+}
+
+/*
+ * CONTENEDOR PRINCIPAL Y CABECERA (TÍTULO Y BOTÓN)
+ */
+.adoptantes-container {
+  padding: 20px;
+  width: 100%;
+  max-width: 1200px; /* Ancho máximo para el contenido */
+  z-index: 2; /* Para estar sobre el overlay */
+  position: relative;
+}
+
+.adoptantes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.adoptantes-title {
+  color: white; /* Texto blanco para el título */
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  margin: 0; /* Eliminar margen predeterminado */
+}
+
+.btn-nuevo-adoptante {
+  background: #1abc9c; /* Color verde/turquesa similar al botón de registro de mascotas */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: bold;
+}
+
+.btn-nuevo-adoptante:hover {
+  background: #16a085;
+}
+
+/*
+ * GRID DE TARJETAS DE ADOPTANTES
+ */
+.adoptantes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Más flexible */
+  gap: 25px;
+  justify-content: center; /* Centra las tarjetas si no llenan la fila */
+}
+
+/*
+ * ESTILO DE CADA TARJETA DE ADOPTANTE
+ */
+.adoptante-card {
+  max-width: 380px; /* Capa de seguridad */
+  background-color: rgba(52, 73, 94, 0.9); /* Fondo oscuro con transparencia */
+  color: white; /* Texto blanco */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.adoptante-card:hover {
+  transform: translateY(-5px); /* Pequeño efecto al pasar el mouse */
+}
+
+.adoptante-card .card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.adoptante-icon {
+  font-size: 2.2em; /* Icono de usuario grande */
+  margin-right: 10px;
+  line-height: 1; /* Para alinear verticalmente */
+}
+
+.adoptante-card h3 {
+  margin: 0;
+  font-size: 1.5em;
+  color: #3498db; /* Color del nombre del adoptante */
+  flex-grow: 1; /* Para que el nombre ocupe el espacio */
+}
+
+.tipo-mascota-tag {
+  background-color: #f39c12; /* Color naranja para la etiqueta del tipo de mascota */
+  color: white;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.adoptante-card .card-details p {
+  margin-bottom: 8px;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+
+.adoptante-card small {
+  font-size: 0.8em;
+  opacity: 0.7;
+  display: block; /* Para que ocupe su propia línea */
+  margin-top: 10px;
+}

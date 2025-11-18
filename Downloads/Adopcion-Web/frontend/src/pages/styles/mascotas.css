@@ -1,0 +1,128 @@
+/*
+ * FONDO DE LA PÁGINA DE MASCOTAS (similar al Dashboard)
+ */
+.mascotas-background {
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  min-height: calc(100vh - 65px); /* Ajusta a la altura del NavBar */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Alinea arriba para dejar espacio al título */
+  position: relative;
+  padding-top: 50px; /* Espacio para el título */
+}
+
+.mascotas-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Overlay oscuro */
+  z-index: 1;
+}
+
+/*
+ * CONTENEDOR PRINCIPAL Y TÍTULO
+ */
+.mascotas-container {
+  padding: 20px;
+  width: 100%;
+  max-width: 1200px; /* Ancho máximo para el contenido */
+  z-index: 2; /* Para estar sobre el overlay */
+  position: relative;
+}
+
+.mascotas-title {
+  text-align: center;
+  color: white; /* Texto blanco para el título */
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/*
+ * GRID DE TARJETAS DE MASCOTAS
+ */
+.mascotas-grid {
+  display: grid;
+  /* CAMBIO CLAVE: Limitamos el ancho máximo de la columna a 320px para evitar el estiramiento */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
+  gap: 25px;
+  justify-content: center; /* Centra las tarjetas si no llenan la fila */
+  margin: 0 auto; /* Asegura que el grid esté centrado si el contenedor es más grande */
+}
+
+/*
+ * ESTILO DE CADA TARJETA DE MASCOTA
+ */
+.mascota-card {
+  background-color: rgba(52, 73, 94, 0.9); /* Fondo oscuro con transparencia, similar al Dashboard */
+  color: white; /* Texto blanco */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* Para que la imagen se ajuste al radio */
+  transition: transform 0.2s ease-in-out;
+  /* Añadimos max-width como capa de seguridad */
+  max-width: 320px; 
+}
+
+.mascota-card:hover {
+  transform: translateY(-5px); /* Pequeño efecto al pasar el mouse */
+}
+
+.mascota-image {
+  width: 100%;
+  height: 200px; /* Altura fija para las imágenes */
+  object-fit: cover; /* Recorta la imagen para cubrir el área */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mascota-details {
+  padding: 15px;
+}
+
+.mascota-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.5em;
+  color: #1abc9c; /* Color del nombre de la mascota */
+}
+
+.mascota-type {
+  font-style: italic;
+  font-size: 0.9em;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.mascota-card p {
+  margin-bottom: 5px;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+
+.mascota-card small {
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/*
+ * BOTÓN DE CONTACTAR
+ */
+.contact-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #3498db; /* Color azul de contacto */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #2980b9;
+}
